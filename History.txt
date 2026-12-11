@@ -1,0 +1,29 @@
+  503  git clone git@github.com:pearse1104/devopsCA2q1.git
+  504  cd devopsCA2q1
+  505  cd ..
+  506  git clone git@github.com:SaranuwatSangsawang/DevOpsCA2q1.git
+  507  ls
+  508  cd DevOpsCA2q1
+  509  nano index.html
+  510  cat index.html
+  511  mkdir -p .github/workflows/cicd.yml
+  512  nano cicd.yml
+  513  cat .github/workflows/cicd.yml
+  514  mkdir -p .github/workflows
+  515  nano .github/workflows/cicd.yml
+  516  cat .github/workflows/cicd.yml
+  517  ls
+  518  cat cicd.yml
+  519  rm cicd.yml
+  520  ls
+  521  mkdir -p .github/workflows
+  522  nano .github/workflows/cicd.yml
+  523  cat .github/orkflows/cicd.yml
+  524  ls
+  525  mkdir -p .github/workflows
+  526  nano .github/workflows/cicd.yml
+  527  git add .
+  528  git commit -m "2 files"
+  529  git push origin main 
+  530  git pull
+  531  whoami > Me.txt
